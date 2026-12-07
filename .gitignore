@@ -4,3 +4,4 @@ finetuned/
 finetune_recording.npy
 handoffs/
 sessions/
+recordings_h5/
